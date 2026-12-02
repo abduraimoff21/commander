@@ -2,6 +2,7 @@
   "name": "commander",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Dashboard of your projects and Claude Code sessions, with a mascot that tells you when one needs you.",
   "engines": { "node": ">=20" },
   "scripts": {

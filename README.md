@@ -73,3 +73,7 @@ Reports contain session names, folders and short prompt and reply excerpts. The 
 ## Credit
 
 The idea comes from screenshots of another developer's Commander app for macOS. This is a separate implementation and contains none of its code. Not affiliated with Anthropic.
+
+## License
+
+[MIT](LICENSE)
