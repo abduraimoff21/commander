@@ -1,0 +1,11 @@
+{
+  "name": "commander",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dashboard of your projects and Claude Code sessions, with a mascot that tells you when one needs you.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node install.js",
+    "start": "node server.js"
+  }
+}

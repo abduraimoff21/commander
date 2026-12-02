@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commander</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="layout">
+    <div id="main">
+      <header>
+        <a class="brand" href="#/projects"><img src="icon.svg" alt="" width="28" height="28">Commander</a>
+        <nav>
+          <a href="#/projects" data-tab="projects">Projects</a>
+          <a href="#/sessions" data-tab="sessions">Sessions</a>
+          <a href="#/usage" data-tab="usage">Usage</a>
+          <a href="#/settings" data-tab="settings">Settings</a>
+        </nav>
+        <input id="search" type="search" placeholder="Search projects (Ctrl+K), Enter to ask" autocomplete="off">
+        <button id="chat-toggle" class="pill">Ask</button>
+      </header>
+      <main id="view"><p class="muted">Loading…</p></main>
+    </div>
+    <aside id="chat" hidden>
+      <div class="chat-head">
+        <div><strong id="chat-title">Ask about everything</strong><small>Reads your files and sessions. Never changes anything.</small></div>
+        <button id="chat-new" class="pill" title="New chat">New</button>
+      </div>
+      <div id="messages"></div>
+      <div id="suggestions"></div>
+      <form id="ask-form">
+        <textarea id="question" rows="2" placeholder="Ask a question…" maxlength="2000"></textarea>
+        <button class="pill dark">Send</button>
+      </form>
+      <small class="muted">Each question uses your Claude plan.</small>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
